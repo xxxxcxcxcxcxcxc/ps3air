@@ -1,0 +1,12 @@
+ps3air includes a modified copy of shairplay under the GNU Lesser General
+Public License, version 2.1 or later. See vendor/shairplay/LICENSE for the
+component licenses and vendor/shairplay/COPYING.LGPL-2.1 for the license text.
+
+The source archive attached to the GitHub release contains the corresponding
+source, including shairplay and its modifications. The README and build
+scripts describe how to rebuild and relink the SPRX. Recipients may modify the
+combined executable for their own use and reverse engineer it to debug those
+modifications, as provided in section 6 of the LGPL.
+
+The VSH module entry code is based on the PS3DK sample distributed under
+the MIT license. See docs/licenses/PS3DK.txt.

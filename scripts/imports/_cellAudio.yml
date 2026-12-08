@@ -1,0 +1,15 @@
+library: _cellAudio
+module: vsh
+exports:
+  - name: cellAudioGetPortConfig
+    nid: '0x74a66af0'
+  - name: cellAudioInit
+    nid: '0x0b168f92'
+  - name: cellAudioPortClose
+    nid: '0x4129fe2d'
+  - name: cellAudioPortOpen
+    nid: '0xcd7bc431'
+  - name: cellAudioPortStart
+    nid: '0x89be28f2'
+  - name: cellAudioPortStop
+    nid: '0x5b1e2c73'

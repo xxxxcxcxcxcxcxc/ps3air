@@ -1,0 +1,6 @@
+library: vshmain
+module: vsh
+import_attributes: 1
+exports:
+  - name: vshmain_EB757101
+    nid: '0xeb757101'

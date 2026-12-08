@@ -1,0 +1,6 @@
+library: vshtask
+module: vshtask
+import_attributes: 9
+exports:
+  - name: vshtask_A02D46E7
+    nid: '0xa02d46e7'

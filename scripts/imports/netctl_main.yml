@@ -1,0 +1,6 @@
+library: netctl_main
+module: vsh
+import_attributes: 1
+exports:
+  - name: netctl_main_9A528B81
+    nid: '0x9a528b81'

@@ -1,0 +1,30 @@
+library: sys_net
+module: sys_net
+import_attributes: 9
+exports:
+  - name: netAccept
+    nid: '0xc94f6939'
+  - name: netBind
+    nid: '0xb0a59804'
+  - name: netClose
+    nid: '0x6db6e8cd'
+  - name: netGetSockName
+    nid: '0x13efe7f5'
+  - name: netListen
+    nid: '0x28e208bb'
+  - name: netRecv
+    nid: '0xfba04f37'
+  - name: netRecvFrom
+    nid: '0x1f953b9f'
+  - name: netSend
+    nid: '0xdc751b40'
+  - name: netSendTo
+    nid: '0x9647570b'
+  - name: netSetSockOpt
+    nid: '0x88f03575'
+  - name: netSocket
+    nid: '0x9c056962'
+  - name: inet_pton
+    nid: '0x8af3825e'
+  - name: ps3air_socketselect
+    nid: '0x3f09e20a'

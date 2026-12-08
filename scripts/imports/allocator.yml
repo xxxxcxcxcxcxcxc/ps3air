@@ -1,0 +1,12 @@
+library: allocator
+module: vsh
+import_attributes: 1
+exports:
+  - name: malloc
+    nid: '0x759e0635'
+  - name: free
+    nid: '0x77a602dd'
+  - name: calloc
+    nid: '0xa72a7595'
+  - name: realloc
+    nid: '0xf7a14a22'

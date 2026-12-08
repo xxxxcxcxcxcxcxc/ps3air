@@ -1,0 +1,9 @@
+library: sys_fs
+module: libfs
+exports:
+  - name: cellFsClose
+    nid: '0x2cb51f0d'
+  - name: cellFsOpen
+    nid: '0x718bf5f8'
+  - name: cellFsRead
+    nid: '0x4d5ff8e2'

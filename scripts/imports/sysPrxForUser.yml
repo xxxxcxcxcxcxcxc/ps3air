@@ -1,0 +1,7 @@
+library: sysPrxForUser
+module: liblv2
+exports:
+  - name: sysThreadCreateEx
+    nid: '0x24a1ea07'
+  - name: sysThreadExit
+    nid: '0xaff080a4'

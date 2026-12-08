@@ -1,0 +1,12 @@
+library: stdc
+module: vsh
+import_attributes: 1
+exports:
+  - name: powf
+    nid: '0x4ddb926b'
+  - name: snprintf
+    nid: '0x3a840ae3'
+  - name: strdup
+    nid: '0xfc0428a6'
+  - name: abort
+    nid: '0x8a6830e7'
